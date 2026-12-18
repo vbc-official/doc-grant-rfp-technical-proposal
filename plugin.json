@@ -1,0 +1,17 @@
+{
+  "name": "doc-grant-rfp-technical-proposal",
+  "displayName": "Writing Compliant, Persuasive RFP Responses and Technical Proposals (Viết hồ sơ dự thầu RFP và đề xuất kỹ thuật chuẩn tuân thủ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-grant-rfp-technical-proposal",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Compliant, Persuasive RFP Responses and Technical Proposals | Viết hồ sơ dự thầu RFP và đề xuất kỹ thuật chuẩn tuân thủ - Soạn thảo hồ sơ trả lời RFP",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-grant-rfp-technical-proposal (Viết hồ sơ dự thầu RFP và đề xuất kỹ thuật chuẩn tuân thủ) to my current task",
+    "Validate inputs and checklist for doc-grant-rfp-technical-proposal"
+  ]
+}
